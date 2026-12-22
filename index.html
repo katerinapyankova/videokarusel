@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Платный урок: оживите бесшовную карусель с хамелеоном в Kling 3.0 через Syntx AI."
+  >
+
+  <meta name="theme-color" content="#17132d">
+
+  <title>Бесшовная видеокарусель — продолжение урока</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!--
+    Оформление информации об оплате ChatGPT.
+    Отдельный файл chameleon.css для этого не нужен.
+  -->
+  <style>
+    .chatgpt-payment-link {
+      display: inline-block;
+      margin-top: 14px;
+      color: #6250c8;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.5;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 4px;
+    }
+
+    .chatgpt-payment-link:hover {
+      text-decoration-style: solid;
+    }
+
+    .chatgpt-payment-note {
+      margin: 20px 0 26px;
+      padding: 17px 19px;
+      border: 1px solid #e1d9f2;
+      border-radius: 14px;
+      background: #f8f5ff;
+      color: inherit;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .chatgpt-payment-note p {
+      margin: 7px 0 10px;
+    }
+
+    .chatgpt-payment-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .chatgpt-payment-note a {
+      color: #6250c8;
+      font-weight: 700;
+      text-underline-offset: 4px;
+    }
+
+    .tool-card__payment-info {
+      margin: 12px 0 0;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+  </style>
+
+  <script defer src="script.js"></script>
+  <script defer src="enhancements.js"></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#lesson">
+    Перейти к содержанию урока
+  </a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>видеокарусель<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Навигация по уроку">
+        <a href="#start">Подготовка</a>
+        <a href="#panorama">Панорама</a>
+        <a href="#slide-3">Слайды 3–8</a>
+        <a href="#publish">Публикация</a>
+      </nav>
+
+      <a class="header-button" href="#start">
+        Начать урок <span aria-hidden="true">↗</span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-navigation"
+      >
+        <span>Содержание урока</span>
+        <span aria-hidden="true">⌄</span>
+      </button>
+    </div>
+
+    <nav
+      class="mobile-navigation"
+      id="mobile-navigation"
+      aria-label="Мобильная навигация"
+      hidden
+    >
+      <a href="#start">Подготовка</a>
+      <a href="#panorama">Слайды 1–2: оживление панорамы</a>
+      <a href="#split">Разделение видео</a>
+      <a href="#slide-3">Слайд 3</a>
+      <a href="#slide-4">Слайд 4</a>
+      <a href="#slide-5">Слайд 5</a>
+      <a href="#slide-6">Слайд 6</a>
+      <a href="#slide-7">Слайд 7</a>
+      <a href="#slide-8">Слайд 8</a>
+      <a href="#publish">Публикация</a>
+    </nav>
+
+    <div class="reading-progress" aria-hidden="true">
+      <span id="reading-progress-bar"></span>
+    </div>
+  </header>
+
+  <main id="lesson">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-badge">
+            Продолжение · после бесплатного урока
+          </p>
+
+          <h1>
+            Бесшовная<br>
+            <span>видеокарусель</span><br>
+            в Instagram
+          </h1>
+
+          <p class="hero-subtitle">
+            8 видеослайдов · Kling 3.0 · Syntx AI
+          </p>
+
+          <p class="hero-description">
+            Оживите уже созданную карусель с хамелеоном.
+            Сохраните персонажа, композицию и все надписи,
+            добавив естественное движение.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="#start">
+              Начать с подготовки →
+            </a>
+
+            <a
+              class="button button--secondary syntx-link"
+              href="https://syntx.ai/welcome/GS0yTd3X"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              Открыть Syntx AI ↗
+            </a>
+          </div>
+
+          <a class="aggregator-link" href="syntx-info.html">
+            Информация об агрегаторе нейросетей Syntx AI
+          </a>
+
+          <div class="hero-meta">
+            <span>✓ Без монтажных программ</span>
+            <span>✓ Готовые промпты</span>
+          </div>
+        </div>
+
+        <div class="hero-result">
+          <p class="hero-result-label">Пример результата</p>
+
+          <div class="hero-video-grid">
+            <figure>
+              <div
+                class="media-slot media-slot--vertical"
+                data-video="assets/videos/slide-01"
+                data-label="Видеослайд 1"
+              ></div>
+              <figcaption>Слайд 1</figcaption>
+            </figure>
+
+            <figure>
+              <div
+                class="media-slot media-slot--vertical"
+                data-video="assets/videos/slide-02"
+                data-label="Видеослайд 2"
+              ></div>
+              <figcaption>Слайд 2</figcaption>
+            </figure>
+          </div>
+
+          <p class="hero-result-note">
+            Одна оживлённая панорама → два вертикальных видео.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container lesson-layout">
+      <aside class="sidebar">
+        <nav class="sidebar-nav" aria-label="Содержание урока">
+          <p class="sidebar-title">Содержание</p>
+          <a href="#start">Подготовка</a>
+          <a href="#panorama">Оживление панорамы</a>
+          <a href="#split">Разделение видео</a>
+          <a href="#slide-3">Слайды 3–8</a>
+          <a href="#publish">Публикация</a>
+        </nav>
+      </aside>
+
+      <div class="lesson-flow">
+
+        <section class="lesson-section" id="start">
+          <div class="section-heading">
+            <p class="eyebrow">Перед началом</p>
+            <h2>Инструменты и исходные файлы</h2>
+          </div>
+
+          <aside class="callout callout--success">
+            <strong>Новые изображения генерировать не нужно</strong>
+            <p>
+              Используем готовую карусель с хамелеоном из бесплатного
+              урока. Сначала оживляем общую панораму 3:2, затем —
+              отдельные изображения 3:4 для слайдов 3–8.
+            </p>
+          </aside>
+
+          <div class="tool-grid">
+            <article class="tool-card">
+              <h3>Syntx AI</h3>
+
+              <p>
+                Раздел «Видео» → Kling 3.0 → режим оживления
+                изображения.
+              </p>
+
+              <a
+                class="syntx-link"
+                href="https://syntx.ai/welcome/GS0yTd3X"
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+              >
+                Открыть Syntx AI ↗
+              </a>
+
+              <a class="aggregator-link" href="syntx-info.html">
+                Информация об агрегаторе нейросетей Syntx AI
+              </a>
+            </article>
+
+            <article class="tool-card">
+              <h3>ChatGPT</h3>
+
+              <p>
+                Техническое разделение оживлённой панорамы
+                на два видеофайла.
+              </p>
+
+              <a
+                href="https://chatgpt.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть ChatGPT ↗
+              </a>
+
+              <p class="tool-card__payment-info">
+                Прямая оплата картой российского банка может быть
+                недоступна. Сначала проверьте бесплатные возможности
+                сервиса.
+              </p>
+
+              <a
+                class="chatgpt-payment-link"
+                href="chatgpt-payment.html"
+              >
+                Как оплатить ChatGPT и другие нейросети из России →
+              </a>
+            </article>
+          </div>
+
+          <h3 class="subsection-title">Как работать в Kling 3.0</h3>
+
+          <ol class="steps-list">
+            <li>
+              Откройте Syntx AI → <strong>«Видео»</strong> →
+              <strong>Kling 3.0</strong>.
+            </li>
+
+            <li>
+              Выберите <strong>Image to Video</strong> или режим
+              оживления изображения.
+            </li>
+
+            <li>
+              Загрузите только один файл, указанный в текущем шаге.
+              Дополнительные референсы не добавляйте.
+            </li>
+
+            <li>
+              Для первой пробы выберите короткую длительность —
+              около 5 секунд, если этот параметр доступен.
+            </li>
+
+            <li>
+              Не меняйте пропорции: панорама остаётся 3:2,
+              слайды 3–8 остаются вертикальными 3:4.
+            </li>
+
+            <li>
+              Скопируйте английский промпт целиком и запустите генерацию.
+            </li>
+
+            <li>
+              Проверьте надписи, лицо, лапы и хвост. При деформации
+              повторите генерацию с тем же промптом.
+            </li>
+          </ol>
+
+          <aside class="callout callout--warning">
+            <strong>Главное правило</strong>
+            <p>
+              Kling не должен создавать надписи заново. Весь текст
+              уже находится на исходных изображениях и должен остаться
+              неподвижным, чётким и без изменений.
+            </p>
+          </aside>
+        </section>
+
+        <section class="lesson-section" id="panorama">
+          <div class="section-heading">
+            <p class="eyebrow">Шаг 1 · слайды 1–2</p>
+            <h2>Сначала оживите общую панораму</h2>
+
+            <p class="section-lead">
+              Не оживляйте левую и правую половины по отдельности.
+              Иначе движение хамелеона и свет могут не совпасть на стыке.
+            </p>
+          </div>
+
+          <aside class="callout">
+            <strong>Что загрузить</strong>
+            <p>
+              Одну готовую панораму 3:2 с хамелеоном и двумя русскими
+              надписями — ту, которую вы разделяли в бесплатном уроке.
+            </p>
+          </aside>
+
+          <figure class="lesson-figure">
+            <div
+              class="media-slot media-slot--panorama"
+              data-image="assets/images/chameleon-panorama-reference"
+              data-label="Референс 3 — исходная панорама хамелеона"
+            ></div>
+
+            <figcaption>
+              Референс 3 — исходная панорамная фотография до оживления.
+            </figcaption>
+          </figure>
+
+          <div class="prompt-card">
+            <div class="prompt-card__top">
+              <div>
+                <span class="lang-badge">EN</span>
+                <strong>Промпт для оживления панорамы</strong>
+              </div>
+
+              <button
+                class="copy-button"
+                type="button"
+                data-copy-target="panorama-prompt"
+              >
+                Скопировать
+              </button>
+            </div>
+
+            <pre class="prompt-card__text" id="panorama-prompt">Animate the ONE uploaded panoramic image into a short premium Instagram carousel video. This is IMAGE-TO-VIDEO editing of an existing finished composition, not a new image generation.
+
+INPUT AND COMPOSITION:
+Preserve the exact original 3:2 panorama, framing, perspective, architecture, stone ledge, colors, lighting and all important details. Keep ONE continuous scene from the far left edge to the far right edge. Do not create a split screen, a border, a collage or two independent videos.
+
+CHARACTER:
+Preserve the exact same chameleon: its head shape, anatomy, body proportions, eyes, skin texture, scale pattern, colors, four legs and distinctive curled tail. Do not redesign the animal and do not add another animal.
+
+TEXT — EXTREMELY IMPORTANT:
+All existing Russian text is already part of the finished image. Preserve every letter, word, punctuation mark, line break, font shape, color, size and position. Keep the text perfectly static and sharp for the entire video. Do not rewrite, regenerate, translate, move, stretch, animate, remove or distort the typography.
+
+Preserve this exact text on the LEFT half:
+“ЭТО НЕ ДВЕ КАРТИНКИ. ЭТО ОДНО ИЗОБРАЖЕНИЕ, КОТОРОЕ ПРОДОЛЖАЕТСЯ В КАРУСЕЛИ”
+
+Preserve this exact text on the RIGHT half:
+“И ТЫ МОЖЕШЬ СОЗДАТЬ ТАКОЕ САМОСТОЯТЕЛЬНО. ДАЖЕ ЕСЛИ НИКОГДА НЕ РАБОТАЛ С НЕЙРОСЕТЯМИ”
+
+MOTION:
+Create calm, subtle, realistic movement. The chameleon breathes naturally, blinks once, makes a very small head movement and takes one or two slow, careful steps along the stone ledge. Its body remains anatomically consistent and continues naturally across the exact center of the panorama. The curled tail makes only a slight natural movement. Add extremely subtle changes in natural light and background atmosphere.
+
+CAMERA:
+Use an almost locked camera with no zoom and no crop. Do not pan far enough to reveal new scenery. The left and right halves must remain suitable for a later technical split into two vertical 3:4 video slides.
+
+QUALITY:
+Premium photorealistic editorial advertising, crisp scales, stable textures, natural shadows and warm Mediterranean light. No morphing, no duplicated limbs, no extra toes, no changing text, no flickering letters, no new captions, no logos, no watermark and no scene transition.</pre>
+          </div>
+
+          <h3 class="result-title">
+            После этого промпта у вас должна получиться такая панорама
+          </h3>
+
+          <p class="muted">
+            Это ещё не слайды 1 и 2, а одно общее горизонтальное видео 3:2.
+          </p>
+
+          <figure class="lesson-figure">
+            <div
+              class="media-slot media-slot--panorama"
+              data-video="assets/videos/chameleon-panorama-reference"
+              data-label="Референс 4 — оживлённая панорама"
+            ></div>
+
+            <figcaption>
+              Референс 4 — пример оживлённой панорамы до разделения.
+            </figcaption>
+          </figure>
+
+          <ul class="check-list">
+            <li>В кадре по-прежнему один хамелеон.</li>
+            <li>Тело, лапы и хвост не деформируются.</li>
+            <li>Центр не превращается в границу двух видео.</li>
+            <li>Обе надписи сохранены и не мерцают.</li>
+            <li>Камера не обрезает края панорамы.</li>
+          </ul>
+        </section>
+
+        <section class="lesson-section" id="split">
+          <div class="section-heading">
+            <p class="eyebrow">Шаг 2</p>
+            <h2>Разделите оживлённую панораму в ChatGPT</h2>
+          </div>
+
+          <aside class="chatgpt-payment-note">
+            <strong>Об оплате ChatGPT</strong>
+
+            <p>
+              Прямая оплата картой российского банка может быть
+              недоступна. На отдельной странице собраны способы оплаты
+              нейросетей из России и важные предупреждения о рисках.
+            </p>
+
+            <p>
+              <a href="chatgpt-payment.html">
+                Посмотреть способы оплаты и ограничения →
+              </a>
+            </p>
+          </aside>
+
+          <ol class="steps-list">
+            <li>Откройте новый чат в ChatGPT.</li>
+
+            <li>
+              Загрузите полученное панорамное <strong>видео</strong>,
+              а не исходную фотографию.
+            </li>
+
+            <li>Скопируйте запрос ниже целиком.</li>
+
+            <li>
+              Дождитесь двух отдельных MP4-файлов и проверьте их
+              размер, длительность и частоту кадров.
+            </li>
+          </ol>
+
+          <div class="prompt-card">
+            <div class="prompt-card__top">
+              <div>
+                <span class="lang-badge">RU</span>
+                <strong>Запрос для разделения видео</strong>
+              </div>
+
+              <button
+                class="copy-button"
+                type="button"
+                data-copy-target="split-prompt"
+              >
+                Скопировать
+              </button>
+            </div>
+
+            <pre class="prompt-card__text" id="split-prompt">Раздели прикреплённое панорамное видео на две абсолютно равные вертикальные части.
+
+Это техническая обработка уже готового видео, а не новая генерация и не монтаж новой сцены.
+
+1. Сначала определи фактическую ширину, высоту, длительность, частоту кадров и наличие звуковой дорожки.
+2. Раздели каждый кадр строго по вертикальной центральной линии: x = ширина / 2.
+3. Левая половина должна стать первым отдельным видео.
+4. Правая половина должна стать вторым отдельным видео.
+5. Не изменяй содержание, не перерисовывай персонажа и не исправляй текст.
+6. Не растягивай, не сжимай и не кадрируй половины дополнительно.
+7. Не добавляй рамки, поля, отступы, переходы, титры или водяные знаки.
+8. Сохрани исходную высоту, длительность и частоту кадров.
+9. Сохрани максимально возможное качество без дополнительной потери детализации.
+10. Если в исходнике есть звук, сохрани его синхронно в обоих файлах. Если звука нет, не добавляй его.
+11. Если исходник не позволяет выполнить корректное разделение без искажения, сначала сообщи мне об этом.
+
+Назови файлы 01_left.mp4 и 02_right.mp4.
+
+Дай каждый файл отдельной ссылкой и напиши для каждого:
+— размер в пикселях;
+— длительность;
+— частоту кадров;
+— наличие или отсутствие звука.
+
+Например, панорамное видео 2160 × 1440 px должно дать два видео по 1080 × 1440 px.</pre>
+          </div>
+
+          <h3 class="result-title">
+            После разделения у вас должны получиться такие слайды 1 и 2
+          </h3>
+
+          <p class="muted">
+            Это два отдельных вертикальных видео 3:4. В карусели они должны
+            визуально продолжать друг друга без шва.
+          </p>
+
+          <div class="media-grid media-grid--split">
+            <figure class="lesson-figure">
+              <div
+                class="media-slot media-slot--vertical"
+                data-video="assets/videos/slide-01"
+                data-label="Видеослайд 1 — левая половина"
+              ></div>
+
+              <figcaption>
+                Слайд 1 — левая половина оживлённой панорамы.
+              </figcaption>
+            </figure>
+
+            <figure class="lesson-figure">
+              <div
+                class="media-slot media-slot--vertical"
+                data-video="assets/videos/slide-02"
+                data-label="Видеослайд 2 — правая половина"
+              ></div>
+
+              <figcaption>
+                Слайд 2 — правая половина оживлённой панорамы.
+              </figcaption>
+            </figure>
+          </div>
+
+          <aside class="callout">
+            <strong>Как проверить бесшовность</strong>
+            <p>
+              Остановите оба видео на одинаковой секунде. Положение тела
+              хамелеона, камня, света и архитектуры на стыке должно
+              совпадать. Затем посмотрите ролики подряд: движение не
+              должно резко менять направление или скорость.
+            </p>
+          </aside>
+        </section>
+
+        <section class="lesson-section" id="slides">
+          <div class="section-heading">
+            <p class="eyebrow">Шаг 3</p>
+            <h2>Оживите отдельные слайды 3–8</h2>
+
+            <p class="section-lead">
+              Для каждого слайда загрузите одно готовое вертикальное
+              изображение из бесплатного урока и используйте его
+              отдельный промпт.
+            </p>
+          </div>
+
+          <aside class="callout callout--success">
+            <strong>Порядок для каждого слайда</strong>
+            <p>
+              Загрузите исходник → выберите Kling 3.0 и Image to Video →
+              вставьте промпт → сгенерируйте → проверьте текст и анатомию →
+              сохраните видео.
+            </p>
+          </aside>
+        </section>
+
+        <!-- Блоки слайдов 3–8 создаются автоматически в script.js -->
+        <div id="slide-lessons"></div>
+
+        <section class="lesson-section" id="publish">
+          <div class="section-heading">
+            <p class="eyebrow">Финальный шаг</p>
+            <h2>Проверка и публикация видеокарусели</h2>
+          </div>
+
+          <ol class="steps-list">
+            <li>
+              Подготовьте восемь видеофайлов в порядке:
+              slide-01, slide-02, slide-03, slide-04,
+              slide-05, slide-06, slide-07, slide-08.
+            </li>
+
+            <li>
+              Убедитесь, что все файлы вертикальные и имеют формат 3:4.
+            </li>
+
+            <li>
+              Откройте Instagram → «+» → публикация → выбор нескольких
+              видеофайлов.
+            </li>
+
+            <li>
+              Проверьте, что Instagram не кадрирует ролики по-разному
+              и не обрезает надписи.
+            </li>
+
+            <li>
+              Посмотрите предпросмотр и пролистайте всю карусель
+              от первого до восьмого слайда.
+            </li>
+          </ol>
+
+          <h3>Финальный чек-лист</h3>
+
+          <ul class="check-list">
+            <li>Первые два слайда продолжают одну панораму.</li>
+            <li>Хамелеон остаётся одним и тем же персонажем.</li>
+            <li>Лапы, глаза, голова и хвост не деформируются.</li>
+            <li>Все русские надписи сохранены полностью.</li>
+            <li>Текст не двигается, не мерцает и не исчезает.</li>
+            <li>Нет новых слов, логотипов и водяных знаков.</li>
+            <li>Движение не отвлекает от чтения.</li>
+            <li>Все восемь видео расположены в правильном порядке.</li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="lesson-footer">
+    <div class="container">
+      <p>Платный урок · готовые промпты · ваш результат</p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <div
+    class="toast"
+    id="copy-toast"
+    role="status"
+    aria-live="polite"
+  >
+    Промпт скопирован
+  </div>
+</body>
+</html>

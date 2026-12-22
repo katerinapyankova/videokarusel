@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>Как оплатить нейросети из России — ChatGPT, Midjourney и другие</title>
+
+  <meta
+    name="description"
+    content="Способы оплаты зарубежных нейросетей из России: Ozon Bank и зарубежная виртуальная карта. Ограничения и меры предосторожности."
+  >
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 45px 20px 60px;
+      color: #252131;
+      background:
+        radial-gradient(
+          circle at 15% 0%,
+          #e5dcff,
+          transparent 34rem
+        ),
+        #f7f7fb;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: #5b46ba;
+      text-underline-offset: 4px;
+    }
+
+    .container {
+      width: min(900px, 100%);
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 24px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .hero,
+    .notice,
+    .method,
+    .warning,
+    .sources {
+      padding: 28px;
+      border: 1px solid #e4dfeb;
+      border-radius: 22px;
+      background: #ffffff;
+    }
+
+    .hero {
+      box-shadow: 0 15px 45px rgba(37, 24, 66, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      color: #1c1828;
+      font-size: clamp(2rem, 6vw, 3.3rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #1c1828;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 0;
+      color: #1c1828;
+      font-size: 1.25rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin-top: 0;
+    }
+
+    .lead {
+      color: #696374;
+      font-size: 17px;
+    }
+
+    .notice {
+      margin: 20px 0;
+      border-left: 4px solid #c88a26;
+      background: #fff9eb;
+    }
+
+    .notice p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      margin: 34px 0 18px;
+      font-size: 1.6rem;
+    }
+
+    .method {
+      margin-bottom: 20px;
+    }
+
+    .method--featured {
+      border: 2px solid #cfc2ef;
+      box-shadow: 0 12px 35px rgba(81, 58, 169, 0.08);
+    }
+
+    .method__head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .method__num {
+      display: grid;
+      flex: 0 0 auto;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      color: #ffffff;
+      background: linear-gradient(145deg, #7965d3, #513aa9);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .recommended {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      color: #4e39a6;
+      background: #eee9ff;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .method ol,
+    .method ul {
+      padding-left: 22px;
+    }
+
+    .method li + li {
+      margin-top: 9px;
+    }
+
+    .fine-print {
+      margin-bottom: 0;
+      color: #696374;
+      font-size: 13px;
+    }
+
+    .card-action {
+      margin-top: 22px;
+      margin-bottom: 20px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      color: #ffffff;
+      background: #6550c5;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .button:hover {
+      color: #ffffff;
+      background: #4e39a6;
+      transform: translateY(-1px);
+    }
+
+    .button--wide {
+      width: 100%;
+    }
+
+    .service-links {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .service-link {
+      display: block;
+      padding: 16px 18px;
+      border: 1px solid #e1d9f2;
+      border-radius: 13px;
+      color: #4e39a6;
+      background: #f8f5ff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .service-link:hover {
+      background: #ece5ff;
+    }
+
+    .service-link small {
+      display: block;
+      margin-top: 4px;
+      color: #696374;
+      font-weight: 400;
+    }
+
+    .warning {
+      margin: 30px 0;
+      border-left: 4px solid #c0392b;
+      background: #fff5f3;
+    }
+
+    .warning ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .warning li + li {
+      margin-top: 11px;
+    }
+
+    .sources {
+      font-size: 14px;
+    }
+
+    .sources li + li {
+      margin-top: 8px;
+    }
+
+    .footer-back {
+      margin: 28px 0 0;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        padding: 25px 12px 40px;
+      }
+
+      .hero,
+      .notice,
+      .method,
+      .warning,
+      .sources {
+        padding: 21px;
+        border-radius: 18px;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .method__head {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <a class="back-link" href="index.html#start">
+      ← Вернуться к уроку
+    </a>
+
+    <section class="hero">
+      <h1>Как оплатить нейросети из России</h1>
+
+      <p class="lead">
+        ChatGPT, Midjourney и другие зарубежные сервисы.
+        Ниже — варианты оплаты и важные предупреждения,
+        которые нужно прочитать до покупки.
+      </p>
+
+      <a
+        class="button"
+        href="https://chatgpt.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Открыть ChatGPT ↗
+      </a>
+    </section>
+
+    <aside class="notice">
+      <h2>Сначала главное</h2>
+
+      <p>
+        Прямая оплата зарубежных сервисов картой российского банка
+        может быть недоступна. Например, OpenAI указывает, что для
+        покупки необходимы поддерживаемый регион и карта банка
+        поддерживаемого региона.
+      </p>
+
+      <p>
+        Способы ниже связаны со сторонними сервисами и не являются
+        официальными способами оплаты OpenAI или Midjourney.
+        Они не отменяют региональные правила сервисов и не дают
+        стопроцентной гарантии успешной оплаты.
+      </p>
+
+      <p>
+        Для прохождения урока платная подписка заранее не требуется.
+        Сначала проверьте бесплатные возможности нужного сервиса.
+      </p>
+    </aside>
+
+    <h2 class="section-title">Способы оплаты</h2>
+
+    <!-- Способ 1: Ozon Bank -->
+    <article class="method method--featured">
+      <span class="recommended">Первый вариант</span>
+
+      <div class="method__head">
+        <span class="method__num">1</span>
+        <h3>Ozon Bank</h3>
+      </div>
+
+      <p>
+        Через представленный сервис можно оплачивать зарубежные
+        подписки, игры и другие цифровые товары из России.
+        В каталоге могут быть доступны ChatGPT, Netflix, Spotify,
+        YouTube, Steam, PlayStation, Xbox и другие сервисы.
+      </p>
+
+      <ol>
+        <li>
+          Нажмите кнопку «Перейти к оплате через Ozon Bank».
+        </li>
+
+        <li>
+          В открывшемся каталоге найдите нужный сервис.
+        </li>
+
+        <li>
+          Внимательно проверьте название подписки, срок действия,
+          регион, итоговую стоимость и получателя платежа.
+        </li>
+
+        <li>
+          Прочитайте условия получения и активации покупки.
+          Если приобретается код, убедитесь, что его регион
+          подходит для вашего аккаунта.
+        </li>
+
+        <li>
+          Проверьте правила возврата. Уже выданный код
+          может быть невозвратным.
+        </li>
+
+        <li>
+          Оплатите доступным способом и сохраните чек
+          и данные заказа.
+        </li>
+      </ol>
+
+      <div class="card-action">
+        <a
+          class="button button--wide"
+          href="https://embedded.multitransfer.ru/ozon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Перейти к оплате через Ozon Bank ↗
+        </a>
+      </div>
+
+      <p class="fine-print">
+        Наличие сервисов, стоимость, комиссия и условия возврата
+        могут меняться. Проверяйте актуальную информацию
+        непосредственно перед оплатой.
+      </p>
+    </article>
+
+    <!-- Способ 2: зарубежная виртуальная карта -->
+    <article class="method">
+      <div class="method__head">
+        <span class="method__num">2</span>
+        <h3>Своя зарубежная виртуальная карта</h3>
+      </div>
+
+      <p>
+        Ещё один вариант — оформить зарубежную виртуальную карту
+        и самостоятельно использовать её для оплаты подписки.
+        Этот способ может потребовать регистрации, проверки личности
+        и пополнения карты.
+      </p>
+
+      <div class="service-links">
+        <a
+          class="service-link"
+          href="https://wanttopay.net"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WantToPay ↗
+          <small>
+            Перейти на сайт сервиса и проверить актуальные условия
+            оформления карты
+          </small>
+        </a>
+
+        <a
+          class="service-link"
+          href="https://www.bybit.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Bybit ↗
+          <small>
+            Проверить доступность карты для вашей страны,
+            требования и комиссии
+          </small>
+        </a>
+      </div>
+
+      <p>
+        Перед оформлением изучите стоимость выпуска карты,
+        комиссии за пополнение и платежи, правила возврата
+        и ограничения по странам.
+      </p>
+
+      <p class="fine-print">
+        Наличие виртуальной карты не гарантирует успешную оплату
+        конкретного сервиса. Платформа может отклонить платёж
+        или применить собственные региональные ограничения.
+      </p>
+    </article>
+
+    <section class="warning">
+      <h2>Важно: о рисках и безопасности</h2>
+
+      <ul>
+        <li>
+          Стопроцентной гарантии успешной оплаты и дальнейшей
+          работы подписки нет. Возможны отклонение платежа,
+          отмена подписки или блокировка аккаунта.
+        </li>
+
+        <li>
+          Все решения об использовании сторонних сервисов
+          и оплате вы принимаете самостоятельно.
+        </li>
+
+        <li>
+          Рекомендуется оплачивать подписку помесячно
+          и не приобретать доступ сразу на несколько месяцев,
+          чтобы уменьшить возможные финансовые риски.
+        </li>
+
+        <li>
+          Не сообщайте в переписке пароль от аккаунта,
+          коды из SMS, CVV и другие конфиденциальные данные.
+        </li>
+
+        <li>
+          Перед оплатой проверяйте адрес сайта, получателя платежа,
+          итоговую сумму и условия возврата. Сохраняйте чеки.
+        </li>
+      </ul>
+    </section>
+
+    <section class="sources">
+      <h2>Полезные официальные источники</h2>
+
+      <ul>
+        <li>
+          <a
+            href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            OpenAI — поддерживаемые страны и регионы
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            OpenAI — почему оплата картой может быть отклонена
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://finance.ozon.ru/promo/payments/zarubezhnye-servisy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ozon Bank — оплата зарубежных сервисов
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <p class="footer-back">
+      <a class="back-link" href="index.html#start">
+        ← Вернуться к уроку
+      </a>
+    </p>
+  </main>
+</body>
+</html>
